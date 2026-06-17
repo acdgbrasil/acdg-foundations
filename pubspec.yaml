@@ -1,0 +1,15 @@
+name: acdg_foundations
+description: >-
+  Recriação fiel, em Dart puro e sem dependências, dos protocolos e tipos de
+  valor fundamentais da stdlib do Swift: Optional, Equatable, Hashable,
+  Comparable, Identifiable, Copyable e Escapable.
+version: 0.1.0
+repository: https://github.com/acdgbrasil/acdg-foundations
+issue_tracker: https://github.com/acdgbrasil/acdg-foundations/issues
+
+environment:
+  sdk: ^3.6.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

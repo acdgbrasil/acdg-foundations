@@ -1,0 +1,11 @@
+# https://dart.dev/tools/private-files
+# Created by `dart pub`
+.dart_tool/
+
+# Pacotes/bibliotecas Dart não versionam o lockfile (só apps versionam)
+pubspec.lock
+
+# Artefatos
+build/
+doc/api/
+.packages

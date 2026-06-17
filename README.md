@@ -230,3 +230,7 @@ dart analyze
 dart test
 dart run example/acdg_foundations_example.dart
 ```
+
+## Licença
+
+[BSD-3-Clause](LICENSE) © 2026 ACDG Technology.
